@@ -2,8 +2,7 @@
 
 > [!WARNING]
 > **Deprecated:** ThingsGUI is deprecated and no longer actively maintained. It has been replaced by **[ThingsCode](https://github.com/thingsdb/thingscode)**, the new official IDE and management interface for ThingsDB.
->
-> Existing installations will continue to work, but all new features and bug fixes are focused on ThingsCode. See the [ThingsCode repository](https://github.com/thingsdb/thingscode) for installation and migration instructions.
+
 
 ---------------------------------------
 
